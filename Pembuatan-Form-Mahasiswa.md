@@ -3,3 +3,11 @@ dan **$_POST.**
 Di sini saya menggunakan metode **POST.**
 Kode HTML dan PHP no 1 : 
 
+![1](https://user-images.githubusercontent.com/62323154/84503566-a8a30b80-ace4-11ea-90de-99250ab0df16.PNG)
+
+![2](https://user-images.githubusercontent.com/62323154/84503582-afca1980-ace4-11ea-8019-02b8c6fbf64f.PNG)
+
+Kode HTML dan PHP no 2 : 
+
+
+
