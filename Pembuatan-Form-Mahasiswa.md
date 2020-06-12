@@ -9,5 +9,8 @@ Kode HTML dan PHP no 1 :
 
 Kode HTML dan PHP no 2 : 
 
+![3](https://user-images.githubusercontent.com/62323154/84503595-b2c50a00-ace4-11ea-958a-9be1564b65e3.PNG)
+
+![4](https://user-images.githubusercontent.com/62323154/84503602-b6589100-ace4-11ea-9368-04097adc2d1c.PNG)
 
 
